@@ -50,7 +50,7 @@ const ServicesOfUs: FC = () => {
     <Box className="space-y-3 m-2 p-3" style={{ background: "#435d52" }}>
       <div className="flex justify-between items-center">
         <img src={logo1} alt="" style={{ width: "110px", height: "auto" }} />
-        <img src={logo} alt="" style={{ width: "120px", height: "auto" }} />
+        
       </div>
       <div
         className="font-content p-3"
@@ -62,7 +62,7 @@ const ServicesOfUs: FC = () => {
         >
           <Icon icon="zi-home" style={{ color: "white" }} className="mr-3" />
           <p className="text-white">
-            Công ty Cổ phần Đầu Tư và Phát Triển Địa Ốc GP Land
+            Phúc Đạt Group
           </p>
         </div>
         <div
@@ -75,7 +75,7 @@ const ServicesOfUs: FC = () => {
             className="mr-3"
           />
           <p className="text-white">
-            Số 37, đường số 12, P.An Phú, TP.Thủ Đức, TP.HCM, Việt Nam
+            Số 122 đường L, TTHC, Khu phố Nhị Đồng 2, Phường Dĩ An, Thành phố Dĩ An, Tỉnh Bình Dương
           </p>
         </div>
         <div
@@ -83,14 +83,14 @@ const ServicesOfUs: FC = () => {
           style={{ borderBottom: "1px solid #665c4b", paddingBottom: "10px" }}
         >
           <Icon icon="zi-call" style={{ color: "white" }} className="mr-3" />
-          <p className="text-white">0921.90.91.92</p>
+          <p className="text-white">0329.662.525</p>
         </div>
         <div
           className="flex flex-col-2 mb-3"
           style={{ borderBottom: "1px solid #665c4b", paddingBottom: "10px" }}
         >
           <Icon icon="zi-at" style={{ color: "white" }} className="mr-3" />
-          <p className="text-white">info@gpland.vn</p>
+          <p className="text-white">phucdat207@gmail.com</p>
         </div>
         <div
           className="flex flex-col-2 mb-3"

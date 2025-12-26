@@ -49,7 +49,7 @@ const FormDangKy: FC = () => {
     }
 
     try {
-      const API_URL = 'https://pro.n8n.vn/webhook/phieu-khao-sat-happy-home';
+      const API_URL = 'https://vps.gpland.vn/webhook/phieu-khao-sat-happy-home';
       const response = await fetch(API_URL, {
         method: 'POST',
         headers: {

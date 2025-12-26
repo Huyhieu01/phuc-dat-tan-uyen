@@ -18,8 +18,8 @@ const tabs: Record<string, MenuItem> = {
     icon: <Icon icon="zi-notif-ring" className="shaking-icon" />,
   },
   "/call": {
-    label: "Gọi ngay",
-    icon: <Icon icon="zi-call" />,
+    label: "Chat ngay",
+    icon: <Icon icon="zi-chat" />,
   },
   // "/pay": {
   //   label: "Thanh toán",
@@ -65,8 +65,16 @@ export const Navigation: FC = () => {
   };
 
   const handleCall = () => {
-    const phoneNumber = "0988555530";
-    window.open(`tel:${phoneNumber}`);
+      openChat({
+        type: "user",
+        id: "0329662525",
+        success: () => {
+          openSnackbar({ text: "Đã mở chat với OA Zalo thành công!", type: "success", position: "bottom" });
+        },
+        fail: (error) => {
+          openSnackbar({ text: "Không thể mở chat với OA Zalo. Vui lòng thử lại sau.", type: "error", position: "bottom" });
+        },
+      });
   };
 
   const handlePay = () => {
@@ -120,7 +128,7 @@ export const Navigation: FC = () => {
     const sendToWebhook = async () => {
       if (access_Token && token && userInfo) {
         try {
-          const webhookUrl = "https://pro.n8n.vn/webhook/miniapp-lark-user"; // replace with your actual webhook URL
+          const webhookUrl = "https://vps.gpland.vn/webhook/miniapp-lark-user"; // replace with your actual webhook URL
           const data = {
             accessToken: access_Token,
             token: token,
